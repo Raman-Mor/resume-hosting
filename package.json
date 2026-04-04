@@ -14,6 +14,7 @@
     "jest": "^30"
   },
   "dependencies": {
+    "@aws-cdk/aws-cloudfront-origins": "^1.203.0",
     "aws-cdk-lib": "^2.245.0",
     "constructs": "^10.5.0"
   }
